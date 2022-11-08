@@ -4,5 +4,5 @@
   </ul>
 <h1>👨🏻‍💻 그라운드 룰</h1>
   <ul>
-    <li><a>공통</a></li>
+    <li><a href="https://github.com/boostcampwm-2022/web37-ZelloDraw/wiki/%EA%B3%B5%ED%86%B5">공통</a></li>
   </ul>
