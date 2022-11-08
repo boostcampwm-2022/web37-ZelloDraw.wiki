@@ -3,8 +3,6 @@
 
 ### 브랜치 전략 : 🌊`Git-flow`
 
-[https://camo.githubusercontent.com/d34a13a073979f4994956c753c7bed9a48a9700b1f6dbd8eb608cee1029ab67f/68747470733a2f2f692e696d6775722e636f6d2f58704e39374d7a2e706e67](https://camo.githubusercontent.com/d34a13a073979f4994956c753c7bed9a48a9700b1f6dbd8eb608cee1029ab67f/68747470733a2f2f692e696d6775722e636f6d2f58704e39374d7a2e706e67)
-
 **메인 브랜치**
 
 항상 유지되는 브랜치
@@ -20,7 +18,9 @@ merge가 되면 사라지는 브랜치
 - **release**: 이번 출시 버전을 준비하는 브랜치
 - **hotfix**: 출시 버전에서 발생한 버그들을 수정하는 브랜치
 
-## 개발 프로세스
+<details>
+<summary>개발 프로세스</summary>
+<div markdown="1">
 
 1. 개발자는 `develop` 브랜치로부터 본인이 개발할 기능을 위한 `feature` 브랜치를 만든다.
 2. `feature` 브랜치에서 기능을 만들다가, 기능이 완성되면 `develop` 브랜치에 merge한다.
@@ -28,12 +28,15 @@ merge가 되면 사라지는 브랜치
 4. `release` 브랜치에 수정 사항이 발생한다면, `release` 브랜치 내에서 수정한다. QA나 Test가 끝이나서 해당 버전을 배포하려면, 해당 브랜치를 `master` 브랜치로 merge한다. bugfix가 있었다면, 해당 내용을 반영하기 위해 `develop` 브랜치에도 merge 한다.
 5. 만약 배포된 상용(`master`) 에서 버그가 발생한다면, `master`에서 `hotfix` 브랜치를 만들고, `hotfix` 브랜치에서 bug fix가 끝나면, `develop`과 `master` 브랜치에 각각 merge합니다.
 
+</div>
+</details>
+
 # 💻 2. **커밋 컨벤션**
 
 
 ### 커밋메시지 양식
 
-`**<타입>: <제목>**`
+**`<타입>: <제목>`**
 
 ex_ feat: 월과 일의 숫자를 두자리로 맞춰주는 기능
 
