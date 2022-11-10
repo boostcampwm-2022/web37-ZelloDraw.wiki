@@ -8,3 +8,10 @@
     <li><a href="https://github.com/boostcampwm-2022/web37-ZelloDraw/wiki/Git-Convention">Git Convention</a></li>
     <li><a>Naming Convention</a></li>
   </ul>
+<h1>🎡 Agile process</h1>
+  <ul>
+    <li><a href="">데일리 스크럼</a></li>
+    <li><a href="">스프린트 계획 회의록</a></li>
+    <li><a href="">팀 회고록</a></li>
+    <li><a href="">개인 회고록</a></li>
+  </ul>
