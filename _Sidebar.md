@@ -9,9 +9,19 @@
     <li><a>Naming Convention</a></li>
   </ul>
 <h1>🎡 Agile process</h1>
-  <ul>
-    <li><a href="">데일리 스크럼</a></li>
-    <li><a href="">스프린트 계획 회의록</a></li>
-    <li><a href="">팀 회고록</a></li>
-    <li><a href="">개인 회고록</a></li>
-  </ul>
+    <details>
+      <summary>데일리 스크럼</summary>
+      <div markdown="1">
+            <ul>
+                <li><a href="">week 1</a></li>
+            </ul>
+      </div>
+    </details>
+    <details>
+      <summary>스프린트 계획 회의록</summary>
+      <div markdown="1">
+            <ul>
+                <li><a href="">week 1</a></li>
+            </ul>
+      </div>
+    </details>
