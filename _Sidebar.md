@@ -10,7 +10,7 @@
   </ul>
 <h1>🎡 Agile process</h1>
   <ul>
-    <li><a href="https://github.com/boostcampwm-2022/web37-ZelloDraw/wiki/%EA%B3%B5%ED%86%B5">데일리 스크럼</a></li>
+    <li><a href="https://github.com/boostcampwm-2022/web37-ZelloDraw/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">데일리 스크럼</a></li>
     <li><a href="">스프린트 계획 회의록</a></li>
     <li><a href="">회고록</a></li>
   </ul>
