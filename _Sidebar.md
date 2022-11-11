@@ -6,7 +6,7 @@
   <ul>
     <li><a href="https://github.com/boostcampwm-2022/web37-ZelloDraw/wiki/%EA%B3%B5%ED%86%B5">그라운드 룰</a></li>
     <li><a href="https://github.com/boostcampwm-2022/web37-ZelloDraw/wiki/Git-Convention">Git Convention</a></li>
-    <li><a>Naming Convention</a></li>
+    <li><a href="https://github.com/boostcampwm-2022/web37-ZelloDraw/wiki/Naming-Convention">Naming Convention</a></li>
   </ul>
 <h1>🎡 Agile process</h1>
   <ul>
