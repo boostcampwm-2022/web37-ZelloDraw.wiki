@@ -1,2 +1,2 @@
-[team ZELLO의 자세한 WIKI는 노션에서 볼 수 있어요📝
-](https://www.notion.so/ZELLO-9e414fde5019400f9ecf6371bfca3775)
+
+![logo-l (1)](https://user-images.githubusercontent.com/68578916/202509363-e20aa5cd-f77b-4cdc-a357-6ad4b15340c4.png)  
