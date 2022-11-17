@@ -1,6 +1,6 @@
 <h1>📕 Home</h1>
   <ul>
-    <li><a href="https://github.com/boostcampwm-2022/web37-ZelloDraw/wiki/ZelloDraw-Wiki">메인페이지</a></li>
+    <li><a href="https://github.com/boostcampwm-2022/web37-ZelloDraw/wiki">메인페이지</a></li>
   </ul>
 <h1>👨🏻‍💻 Rules</h1>
   <ul>
